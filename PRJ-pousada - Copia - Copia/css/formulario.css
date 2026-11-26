@@ -1,0 +1,138 @@
+*{
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: #F6ECDD;
+    color: #3E2E22;
+    overflow-x: hidden;
+}
+
+img{
+    max-width: 100%;
+}
+
+.barra-navegacao{
+    background-color: #EADFC8;
+    border-bottom: 3px solid #B5652A;
+}
+
+.menu{
+    display: flex;
+    gap: 2% 4%;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    padding: 2% 0;
+    flex-wrap: wrap;
+}
+
+.logoNav .texto{
+    font-family: "Fraunces", serif;
+    font-weight: 600;
+    font-size: 140%;
+    letter-spacing: 0.03em;
+}
+
+.texto{
+    font-family: "Fredoka", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    color: #3E2E22;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.texto:hover{
+    color: #B5652A;
+}
+
+.box{
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    width: 82%;
+    margin: 3% auto;
+    border: 3px solid #B5652A;
+    background-color: #FFFBF4;
+    overflow: hidden;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 18px;
+    width: 50%;
+    padding: 4%;
+}
+
+.form div{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+label{
+    font-family: "Fredoka", sans-serif;
+    font-weight: 500;
+    color: #3E2E22;
+}
+
+input,
+select{
+    font-family: "Fredoka", sans-serif;
+    font-size: 100%;
+    color: #3E2E22;
+    background-color: #F6ECDD;
+    border: 2px solid #5C7A4B;
+    border-radius: 10px;
+    padding: 10px 14px;
+    width: 100%;
+    transition: border-color 0.2s ease;
+}
+
+input:hover,
+select:hover{
+    border-color: #B5652A;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    width: auto;
+    accent-color: #B5652A;
+}
+
+button{
+    display: inline-block;
+    font-family: "Fredoka", sans-serif;
+    font-weight: 500;
+    font-size: 100%;
+    color: #FFFBF4;
+    background-color: #B5652A;
+    border: none;
+    border-radius: 67px;
+    padding: 12px 32px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+button:hover{
+    background-color: #8F4C1E;
+    transform: translateY(-2px);
+}
+.box section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    width: 50%;
+    margin: 0;
+    padding: 4%;
+    background-color: #EADFC8;
+    border-left: 3px solid #5C7A4B;
+}

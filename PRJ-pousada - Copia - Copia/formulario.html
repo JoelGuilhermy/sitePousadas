@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pousada Vento Sul</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/formulario.css">
+    <script src="./js/script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="barra-navegacao">
+            <ul class="menu">
+                <li class="logoNav"><a href="index.html" class="texto">Vento Sul</a></li>
+                <li><a href="index.html" class="texto">Início</a></li>
+                <li><a href="acomodacoes.html" class="texto">Acomodações</a></li>
+                <li><a href="galeria.html" class="texto">Galeria</a></li>
+                <li><a href="#formulario" class="texto">Formulário</a></li>
+            </ul>
+        </nav>
+
+        <div class="box" id="formulario">
+            <form class="form">
+                <div>
+                    <label for="txName">Nome:</label>
+                    <input type="text" placeholder="nome" id="txName">
+                </div>
+
+                <div>
+                    <label for="txEmail">Email:</label>
+                    <input type="text" placeholder="email" id="txEmail">
+                </div>
+
+                <div>
+                    <label for="txNascimento">Data de Nascimento:</label>
+                    <input type="date" id="txNascimento">
+                </div>
+
+                <div>
+                    <label>Gênero:</label>
+                    <input type="radio" name="genero" id="masculino" value="masculino">
+                    <label for="masculino">Masculino</label>
+                    <input type="radio" name="genero" id="feminino" value="feminino">
+                    <label for="feminino">Feminino</label>
+                </div>
+
+                <div>
+                    <label for="estado">Estado:</label>
+                    <select id="estado">
+                        <option value="SP">SP</option>
+                        <option value="RJ">RJ</option>
+                        <option value="SC">SC</option>
+                        <option value="MG">MG</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label>Atividades preferidas:</label>
+                    <input type="checkbox" name="atividades[]" id="idCorrer" value="Correr">
+                    <label for="idCorrer">Correr</label>
+                    <input type="checkbox" name="atividades[]" id="idNadar" value="Nadar">
+                    <label for="idNadar">Nadar</label>
+                    <input type="checkbox" name="atividades[]" id="idTuristar" value="Turistar">
+                    <label for="idTuristar">Turistar</label>
+                </div>
+
+                <div>
+                    <label for="txTelefone">Telefone:</label>
+                    <input type="tel" name="txTelefone" id="txTelefone">
+                </div>
+
+                <div>
+                    <button type="button" onclick="visualizarDados()">Enviar</button>
+                </div>           
+            </form>
+
+            <section>
+                <h1>Dados preenchidos</h1>
+                <p id="pNome"></p>
+                <p id="pEmail"></p>
+                <p id="pNascimento"></p>
+                <p id="pGenero"></p>
+                <p id="pEstado"></p>
+                <p id="pAtividades"></p>
+            </section>
+        </div>
+    </header>
+</body>
+</html>

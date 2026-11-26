@@ -1,0 +1,234 @@
+:root{
+    --sand: #F6ECDD;
+    --sand-deep: #EADFC8;
+    --bark: #3E2E22;
+    --clay: #B5652A;
+    --clay-dark: #8F4C1E;
+    --moss: #5C7A4B;
+    --gold: #E7B463;
+    --white-soft: #FFFBF4;
+
+    --font-display: "Fraunces", serif;
+    --font-body: "Fredoka", sans-serif;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+img{
+    max-width: 100%;
+}
+
+.back{
+    background-color: var(--sand);
+    color: var(--bark);
+    overflow-x: hidden;
+}
+
+.barra-navegacao{
+    background-color: var(--sand-deep);
+    border-bottom: 3px solid var(--clay);
+}
+.menu{
+    display: flex;
+    gap: 2% 4%;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    padding: 2% 0;
+    flex-wrap: wrap;
+}
+.logoNav .texto{
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 140%;
+    letter-spacing: 0.03wx;
+}
+
+.texto{
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-style: normal;
+    color: var(--bark);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.texto:hover{
+    color: var(--clay);
+}
+
+.texto:focus-visible{
+    outline: 3px solid var(--gold);
+    outline-offset: 3px;
+}
+
+.secGaleria{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 82%;
+    margin: 3% auto;
+}
+
+.text{
+    display: flex;
+    justify-content: center;
+    bottom: 15%;
+}
+
+.textoGaleria{
+    font-family: var(--font-body);
+    font-size: larger;
+    text-align: center;
+    margin-bottom: 45%;
+}
+
+.fofinho{
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-style: normal;
+    color: var(--bark);
+    text-decoration: none;
+    transition: color 0.2s ease;
+    line-height: 1.4;
+}
+
+.gridGaleria{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 3%;
+    width: 100%;
+}
+
+.itemGaleria{
+    background-color: var(--white-soft);
+    border: 3px solid var(--clay);
+    overflow: hidden;
+}
+
+.imgGaleria{
+    display: block;
+    width: 100%;
+    height: 28vh;
+    min-height: 180px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.rodape{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--bark);
+    color: var(--sand);
+    padding: 3% 0 1.5%;
+}
+
+.rodapeTopo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8%;
+    width: 82%;
+    flex-wrap: wrap;
+    padding-bottom: 2%;
+}
+
+.logoRodape{
+    border-radius: 3%;
+}
+
+.menuRodape{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    list-style: none;
+}
+
+.menuRodape .texto,
+.infoRodape .textoRodape,
+.rodapeBase .textoRodape{
+    color: var(--sand);
+}
+
+.menuRodape .texto:hover{
+    color: var(--gold);
+}
+
+.rodapeBase{
+    width: 82%;
+    border-top: 1px solid rgba(246, 236, 221, 0.3);
+    padding-top: 1.5%;
+    display: flex;
+    justify-content: center;
+}
+
+.textoRodape{
+    font-family: var(--font-body);
+    font-size: 95%;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 1000px){
+    .secGaleria{
+        width: 90%;
+    }
+    .gridGaleria{
+        grid-template-columns: repeat(2, 1fr);
+        gap: 4%;
+    }
+}
+
+/* ---------- Celular ---------- */
+@media (max-width: 768px) {
+    .secGaleria{
+        width: 90%;
+    }
+    .gridGaleria{
+        grid-template-columns: 1fr;
+        gap: 5%;
+    }
+    .imgGaleria{
+        height: 32vh;
+    }
+    .rodapeTopo{
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    .menuRodape{
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px){
+    .logoNav{
+        flex-basis: 100%;
+        text-align: center;
+    }
+    .menu{
+        padding: 4% 3%;
+        gap: 10px 5vw;
+    }
+    .secGaleria{
+        width: 92%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    html{
+        scroll-behavior: auto;
+    }
+    *{
+        transition: none !important;
+    }
+}

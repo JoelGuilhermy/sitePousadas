@@ -1,0 +1,432 @@
+:root{
+    --sand: #F6ECDD;
+    --sand-deep: #EADFC8;
+    --bark: #3E2E22;
+    --clay: #B5652A;
+    --clay-dark: #8F4C1E;
+    --moss: #5C7A4B;
+    --gold: #E7B463;
+    --white-soft: #FFFBF4;
+
+    --font-display: "Fraunces", serif;
+    --font-body: "Fredoka", sans-serif;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+img{
+    max-width: 100%;
+}
+
+.back{
+    background-color: var(--sand);
+    color: var(--bark);
+    overflow-x: hidden;
+}
+
+.barra-navegacao{
+    background-color: var(--sand-deep);
+    border-bottom: 3px solid var(--clay);
+}
+.menu{
+    display: flex;
+    gap: 2% 4%;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    padding: 2% 0;
+    flex-wrap: wrap;
+}
+.logoNav .texto{
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 140%;
+    letter-spacing: 0.03em;
+}
+.sec1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 82%;
+    margin: 3% auto;
+}
+.text{
+    display: flex;
+    justify-content: center;
+}
+.textoacomodaçao{
+    font-family: var(--font-body);
+    font-size: larger;
+    text-align: center;
+    margin-bottom: 4%;
+}
+
+
+.texto{
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-style: normal;
+    color: var(--bark);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.texto:hover{
+    color: var(--clay);
+}
+
+.texto:focus-visible,
+.botao:focus-visible{
+    outline: 3px solid var(--gold);
+    outline-offset: 3px;
+}
+
+.boxacom{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    width: 100%;
+    border: solid #000000;
+    background-color: var(--white-soft);
+    overflow: hidden;
+    margin: 3% auto;
+}
+.img{
+    width: 50%;
+    height: 30vh;
+    min-height: 220px;
+    object-fit: cover;
+}
+.meio{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    width: 50%;
+    padding: 4%;
+    text-align: center;
+}
+.meio .fofinho{
+    font-size: 150%;
+    margin-bottom: 0;
+}
+
+.botao{
+    display: inline-block;
+    font-family: var(--font-body);
+    font-weight: 500;
+    font-style: normal;
+    text-align: center;
+    color: var(--white-soft);
+    text-decoration: none;
+    font-size: 100%;
+    background-color: var(--clay);
+    border: none;
+    border-radius: 67px;
+    padding: 12px 32px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.botao:hover{
+    background-color: var(--clay-dark);
+    transform: translateY(-2px);
+}
+
+.fofinho{
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-style: normal;
+    color: var(--bark);
+    text-decoration: none;
+    transition: color 0.2s ease;
+    line-height: 1.4;
+}
+
+.preço{
+    font-family: "Alfa Slab One", serif;
+    font-weight: 400;
+    font-style: normal;
+    text-align: center;
+}
+.sect2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 82%;
+    margin: 3% auto;
+}
+.sect3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 82%;
+    margin: 2% auto 4%;
+}
+
+.caixas {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 2%;
+}
+
+.cardcaixas {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 32%;
+    background-color: var(--white-soft);
+    border: 3px solid #000000;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    box-sizing: border-box;
+    overflow: hidden;
+    padding-bottom: 20px;
+}
+
+.cardcaixas .preço{
+    margin-bottom: 14px;
+}
+
+.imgcaixas {
+    width: 100%;
+    height: 18vh;
+    min-height: 150px;
+    object-fit: cover;
+}
+
+.textocaixas {
+    flex: 1;
+    text-align: center;
+    font-size: 100%;
+    line-height: 1.4;
+    margin: 5% 5% 4%;
+    font-family: var(--font-body);
+    font-weight: 400;
+    font-style: normal;
+    color: var(--bark);
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.imagem-ampliada {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.85);
+
+    justify-content: center;
+    align-items: center;
+}
+
+.imagem-ampliada:target {
+    display: flex;
+}
+
+body:has(.imagem-ampliada:target) {
+    overflow: hidden;
+}
+
+.imagem-ampliada .boxacom {
+    width: 90%;
+    max-width: 900px;
+    max-height: 90vh;
+    margin: 0;
+    cursor: default;
+}
+
+.imagem-ampliada .img {
+    width: 50%;
+    height: auto;
+    min-height: 280px;
+    object-fit: cover;
+    cursor: default;
+}
+
+.imagem-ampliada .meio {
+    gap: 12px;
+}
+
+.imagem-ampliada .textocaixas {
+    flex: none;
+    margin: 0 0 8px;
+}
+
+.imagem-ampliada .botao {
+    margin-top: 6px;
+}
+
+.fechar {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: white;
+    font-size: 45px;
+    font-weight: bold;
+    line-height: 1;
+    text-decoration: none;
+    cursor: pointer;
+    z-index: 1;
+}
+
+.rodape{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--bark);
+    color: var(--sand);
+    padding: 3% 0 1.5%;
+}
+
+.rodapeTopo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8%;
+    width: 82%;
+    flex-wrap: wrap;
+    padding-bottom: 2%;
+}
+
+.logoRodape{
+    border-radius: 3%;
+}
+
+.menuRodape{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    list-style: none;
+}
+
+.menuRodape .texto,
+.infoRodape .textoRodape,
+.rodapeBase .textoRodape{
+    color: var(--sand);
+}
+
+.menuRodape .texto:hover{
+    color: var(--gold);
+}
+
+.rodapeBase{
+    width: 82%;
+    border-top: 1px solid rgba(246, 236, 221, 0.3);
+    padding-top: 1.5%;
+    display: flex;
+    justify-content: center;
+}
+
+.textoRodape{
+    font-family: var(--font-body);
+    font-size: 95%;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+
+@media (max-width: 1000px){
+    .sec1,
+    .sect3{
+        width: 90%;
+    }
+    .cardcaixas{
+        width: 48%;
+    }
+    .caixas{
+        justify-content: center;
+        gap: 3%;
+        row-gap: 20px;
+    }
+}
+@media (max-width: 768px) {
+    .boxacom{
+        flex-direction: column;
+    }
+    .img,
+    .meio{
+        width: 100%;
+    }
+    .img{
+        height: 28vh;
+    }
+    .meio{
+        padding: 6% 5%;
+    }
+    .sect3 {
+        width: 90%;
+    }
+
+    .cardcaixas {
+        width: 100%;
+    }
+
+    .imgcaixas {
+        height: 25vh;
+    }
+
+    .rodapeTopo{
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    .menuRodape{
+        align-items: center;
+    }
+    .fechar{
+        top: 6px;
+        right: 16px;
+    }
+    .imagem-ampliada .boxacom{
+        max-height: 86vh;
+    }
+    .imagem-ampliada .img{
+        width: 100%;
+        height: 30vh;
+        min-height: 0;
+        flex-shrink: 0;
+    }
+}
+
+@media (max-width: 480px){
+    .logoNav{
+        flex-basis: 100%;
+        text-align: center;
+    }
+    .menu{
+        padding: 4% 3%;
+        gap: 10px 5vw;
+    }
+    .sec1{
+        width: 92%;
+    }
+    .meio .fofinho{
+        font-size: 125%;
+    }
+    .preço{
+        font-size: 120%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    html{
+        scroll-behavior: auto;
+    }
+    *{
+        transition: none !important;
+    }
+}
